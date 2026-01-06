@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "scale"
+  site-url: "https://Ahmed-Khaled-Saleh.github.io/scale"
+  description: "A set of utils for large scale expirements."
+  repo-branch: main
+  repo-url: "https://github.com/Ahmed-Khaled-Saleh/scale"
